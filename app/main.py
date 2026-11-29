@@ -3,6 +3,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from app import models
 from app.database import Base, engine
+from app.routers import categories
 
 asynccontextmanager
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
@@ -12,3 +13,5 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
 
 app = FastAPI(title="Expense Tracker API", description="Personal expense tracker backend with REST and GraphQL APIs.",
     version="0.1.0", lifespan=lifespan)
+
+app.include_router(categories.router)
