@@ -1,0 +1,6 @@
+fastapi[standard]>=0.165.0,<1.0.0
+sqlalchemy>=2.0.0,<3.0.0
+pydantic>=2.9.0,<3.0.0
+strawberry-graphql[fastapi]>=0.341.0,<1.0.0
+pytest>=9.0.0,<10.0.0
+httpx>=0.28.0,<1.0.0
