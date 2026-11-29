@@ -88,3 +88,15 @@ class ExpenseResponse(BaseModel):
     spent_on: date
     category_id: int
     category: CategoryResponse
+
+class CategorySummaryItem(BaseModel):
+
+    category_name: str
+    total: Decimal
+    percentage: float
+
+class MonthlySummaryResponse(BaseModel):
+
+    month: str
+    total: Decimal
+    breakdown: list[CategorySummaryItem]
