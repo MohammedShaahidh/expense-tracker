@@ -60,9 +60,3 @@ Tests run against an isolated temporary SQLite database per test (`tmp_path` + `
 ```bash
 pytest -v
 ```
-
-## API & Tooling Documentation
-- API contract: [MD_Files/API_CONTRACT.md](MD_Files/API_CONTRACT.md)
-- cURL lifecycle guide: [curl.md](curl.md)
-- Postman collection export: [postman/Expense_Tracker_API.postman_collection.json](postman/Expense_Tracker_API.postman_collection.json)
-- Architecture & review docs: [MD_Files/TECHNICAL_DESIGN.md](MD_Files/TECHNICAL_DESIGN.md), [MD_Files/REVIEW_CHECKLIST.md](MD_Files/REVIEW_CHECKLIST.md)
