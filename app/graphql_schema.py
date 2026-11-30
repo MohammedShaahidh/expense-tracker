@@ -31,7 +31,7 @@ class CategoryType:
     def expenses(self, info: strawberry.types.Info) -> list[ Annotated["ExpenseType", strawberry.lazy("app.graphql_schema")] ]:
         db: Session = info.context["db"]
         rows = services.list_expenses(db, category_id=self.id)
-        return [ExpenseType.from_model(row) for row in rows]
+        return [ExpenseType.from_orm(row) for row in rows]
 
 
 @strawberry.type(name="Expense", description="Represents an expense entry.")
